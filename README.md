@@ -134,4 +134,4 @@ It then maps the working directory to the corresponding project folder in `~/.cl
 
 ## License
 
-MIT
+[MIT](LICENSE)
